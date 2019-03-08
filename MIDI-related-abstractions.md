@@ -1,4 +1,4 @@
-# MIDI related abstractions
+## MIDI Related Abstractions
 
 1. midi_cc_relative_arturia_beatstep.pd
 
