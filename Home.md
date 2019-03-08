@@ -1,4 +1,6 @@
-# Collection of Pure Data Abstractions
+###  Collection of Pure Data Abstractions
 
-## [[MIDI Related Abstractions | MIDI related abstractions]]
-## [[Misc Tools | Misc Tools]]
+Feel free to use the abstractions. Feel free to contribute, comment and help to improve this growing collection.
+
+#####  [[MIDI Related Abstractions | MIDI related abstractions]]
+#####  [[Misc Tools | Misc Tools]]
