@@ -1,4 +1,5 @@
 ## MIDI Related Abstractions
+[-- DOWNLOAD ALL --](https://github.com/tob-har/Pd_Abstractions_Public/archive/master.zip)
 
 1. [midi_cc_relative_arturia_beatstep.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/midi_cc_relative_arturia_beatstep.pd)
 
