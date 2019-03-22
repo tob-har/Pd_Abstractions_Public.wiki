@@ -7,14 +7,14 @@
 
 ### Documentation
 
-1. [midi_cc_relative_arturia_beatstep.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/midi_cc_relative_arturia_beatstep.pd)
+1. [ctlin_rel_64.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/ctlin_rel_64.pd)
 
-Read out the relative mode #1 from Arturia Beatstep controllers. Works for other relative mode MIDI CC controllers, too. 
+Read out the relative MIDI CC values. This example features relative mode #1 from Arturia Beatstep controllers, but works for other relative mode MIDI CC controllers, too. 
 
 
-2. [midi_poly_aftertouch_arturia_beatstep.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/midi_poly_aftertouch_arturia_beatstep.pd)
+2. [polyin_to_ctlout.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/polyin_to_ctlout.pd)
 
-Read out polyphonic aftertouch note per note as stream of 0 to 127 values. So it is easy to use single notes aftertouch values as MIDI CC controller or otherwise.
+Read out polyphonic aftertouch note per note as stream of 0 to 127 values. So it is easy to process or output single notes aftertouch values as MIDI CC controller.
 
 3. [midi_note_dispatcher.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/midi_note_dispatcher.pd)
 
