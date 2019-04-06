@@ -18,4 +18,4 @@ Read out polyphonic aftertouch note per note as stream of 0 to 127 values. So it
 
 3. [midi_note_dispatcher.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/midi_note_dispatcher.pd)
 
-Take MIDI Note input (Note Nr & Velocity) from one MIDI channel and distribute to several different output channels. With this tool you can, for example spread notes between different synths listening to different MIDI channels, or play different layers of one instrument-rack (or sth. similar).
+Take MIDI Note input (Note Nr & Velocity) from one MIDI channel and distribute to several different them output channels. With this tool you can, for example spread notes between different synths listening to different MIDI channels, or play different layers of one instrument-rack (or sth. similar).
