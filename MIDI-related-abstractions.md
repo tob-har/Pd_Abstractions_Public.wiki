@@ -11,12 +11,10 @@
 
 Read out relative MIDI CC values. This example features relative mode #1 from Arturia Beatstep controllers, but works for other relative mode MIDI CC controllers, too.
 
-This features Arturia Beatsetp Relative Mode #2
-[ctlin_rel_127.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/ctlin_rel_127.pd)
 
-This features Arturia Beatstep Relative Mode #3
-[ctlin_rel_16.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/ctlin_rel_16.pd)
+[ctlin_rel_127.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/ctlin_rel_127.pd) features Arturia Beatsetp Relative Mode #2.
 
+[ctlin_rel_16.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/ctlin_rel_16.pd) features Arturia Beatstep Relative Mode #3.
 
 2. [polyin_to_ctlout.pd](https://github.com/tob-har/Pd_Abstractions_Public/blob/master/polyin_to_ctlout.pd)
 
