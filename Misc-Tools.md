@@ -1,6 +1,6 @@
 ***
 
-[--- DOWNLOAD ALL pd ABSTRACTIONS ---](https://github.com/tob-har/Pd_Abstractions_Public/archive/master.zip)
+[--- DOWNLOAD ALL pd ABSTRACTIONS and help files ---](https://github.com/tob-har/Pd_Abstractions_Public/archive/master.zip)
 
 ***
 
